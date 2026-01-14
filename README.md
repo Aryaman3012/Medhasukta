@@ -121,11 +121,3 @@ Memory is inseparable from time. The system must treat recency, repetition, and 
 ### A Theory of Self-Consistency
 
 The agent brain must maintain coherence across memories. This requires conflict detection, merging, and hierarchical precedence. Core should override semantic; semantic should override single episodes; episodes should override raw events when they represent consolidated truth. When contradictions occur, the system should reduce confidence and seek more evidence. Coherence is what prevents the memory system from becoming a set of competing narratives.
-
-## Intended Outcomes
-
-A memory architecture built on these principles yields an agent that feels less like a stateless chatbot and more like a stable cognitive partner. It remembers what matters without hoarding trivia. It generalizes from experience without fossilizing early errors. It stays coherent across projects by tagging context and enforcing retrieval budgets. It preserves identity-level truths while still allowing evolution. Most importantly, it treats memory not as storage, but as an adaptive system that improves the quality of future decisions.
-
-## Scope and Extensions
-
-This design is intended as a foundation. It can be extended with richer schema learning, graph-based semantic structures, skill memory for procedural competence, and multi-agent shared memory with isolation boundaries. It can also be evaluated using behavioral tests: whether the agent retrieves the right prior preference under pressure, whether it avoids repeating past mistakes, whether it stays consistent over long gaps, and whether it can explain the provenance of the memories guiding its actions. The guiding idea remains the same: memory is not what is kept; it is what is made reliably available to guide the future.
